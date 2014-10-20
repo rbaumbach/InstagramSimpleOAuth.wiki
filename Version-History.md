@@ -1,8 +1,12 @@
 # Version History
 
-## Version 0.0.2
+## Version 0.1.1
 
-* Minor updates
+* Fixed bug regarding [trailing forward slash in Instagram authorization code response](https://github.com/rbaumbach/InstagramSimpleOAuth/issues/1).
+
+## Version 0.1.0
+
+* Changed InstagramLoginResponse format
 
 ## Version 0.0.1
 
