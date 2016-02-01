@@ -1,6 +1,6 @@
 ## Version 0.3.1
 
-* Minor update only.  Not interface changes made.
+* Minor update only.  No interface changes made.
 
 ## Version 0.3.0
 
